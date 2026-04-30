@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+.idea/
+.vscode/
+*.aux
+*.log
+*.out
+*.toc
+report_temp.tex
+research_report_*.pdf
